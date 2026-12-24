@@ -75,7 +75,7 @@ export default function Home() {
           <p className="hero-description">The crypto sage who preaches the gospel<br className="desktop-break"/> of <strong>engagement</strong> and <strong>networking</strong> in the <strong>Web3</strong> world.</p>
           <div className="hero-actions">
             <a className="btn btn-primary" href="https://t.me/donnycryptx" target="_blank" rel="noreferrer"><FaPaperPlane size={17} fill="currentColor"/> Join Channel</a>
-            <a className="btn btn-outline" href="https://x.com/Crypto_Rexa" target="_blank" rel="noreferrer"><X size={17}/> Follow on X</a>
+            <a className="btn btn-outline" href="https://x.com/Crypto_Rexa" target="_blank" rel="noreferrer"><FaXTwitter size={17}/> Follow on X</a>
             <a className="btn btn-outline" href="#projects">Explore Projects <FaArrowRight size={16}/></a>
           </div>
           <div className="hero-tags"><span><FaLocationDot/> South Africa</span><span><FaCalendarDays/> 1+ Year in Web3</span><span><FaFire/> 251+ Subscribers</span></div>
